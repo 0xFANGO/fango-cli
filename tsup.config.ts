@@ -5,5 +5,5 @@ export default defineConfig({
 	format: ['esm'],
 	target: 'node18',
 	banner: {js: '#!/usr/bin/env node'},
-	noExternal: [/(.*)/],
+	external: ['react-devtools-core'],
 });

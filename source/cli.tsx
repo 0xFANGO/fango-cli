@@ -1,1 +1,4 @@
-console.log('fango-cli scaffold works');
+import {render} from 'ink';
+import {App} from './app.js';
+
+render(<App />);
