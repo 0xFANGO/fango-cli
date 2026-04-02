@@ -15,6 +15,7 @@ export const Experience: FC<ExperienceProps> = ({experiences}) => (
 		flexDirection="column"
 		borderStyle="round"
 		paddingX={1}
+		paddingY={1}
 	>
 		<Box marginBottom={1}>
 			<Text bold color="red">
@@ -24,7 +25,7 @@ export const Experience: FC<ExperienceProps> = ({experiences}) => (
 		{experiences.map((exp) => (
 			<Box key={`${exp.company}-${exp.from}`} flexDirection="column" marginBottom={1}>
 				<Box justifyContent="space-between">
-					<Text bold>{truncate(exp.company, 20)}</Text>
+					<Text bold color="white">{truncate(exp.company, 20)}</Text>
 					<Text>{truncate(exp.title, 22)}</Text>
 				</Box>
 				<Box justifyContent="space-between">

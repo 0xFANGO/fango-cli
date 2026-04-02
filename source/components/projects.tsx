@@ -15,6 +15,7 @@ export const Projects: FC<ProjectsProps> = ({projects}) => (
 		flexDirection="column"
 		borderStyle="round"
 		paddingX={1}
+		paddingY={1}
 	>
 		<Box marginBottom={1}>
 			<Text bold color="red">
@@ -23,7 +24,7 @@ export const Projects: FC<ProjectsProps> = ({projects}) => (
 		</Box>
 		{projects.map((proj) => (
 			<Box key={proj.name} gap={1}>
-				<Text bold>{proj.name}</Text>
+				<Text bold color="white">{proj.name}</Text>
 				<Text dimColor>·</Text>
 				<Text dimColor>{truncate(proj.description, 30)}</Text>
 			</Box>
