@@ -19,8 +19,8 @@ export interface Link {
 
 export const profile = {
 	name: 'Fango',
-	title: 'Full Stack Engineer & AI Builder',
-	tagline: 'The 0x is intentional — hex enthusiast.',
+	title: 'Solo Builder & AI Engineer',
+	tagline: 'Building ListenHub — turn anything into podcasts, speech & video.',
 };
 
 export const experiences: Experience[] = [
@@ -31,13 +31,43 @@ export const experiences: Experience[] = [
 		from: '2025',
 		to: 'Present',
 	},
+	{
+		company: 'TikTok',
+		location: 'Beijing',
+		title: 'Sr. Frontend Engineer',
+		from: '2024',
+		to: '2025',
+	},
+	{
+		company: 'DiDi',
+		location: 'Beijing',
+		title: 'Sr. Frontend Engineer',
+		from: '2021',
+		to: '2023',
+	},
+	{
+		company: 'SF Express',
+		location: 'Beijing',
+		title: 'Frontend Engineer',
+		from: '2018',
+		to: '2021',
+	},
 ];
 
 export const projects: Project[] = [
+	{name: 'ListenHub', description: 'AI audio platform — podcasts, TTS, video'},
 	{name: 'fango-cli', description: 'This terminal card you\'re looking at'},
 ];
 
+export const education = {
+	school: 'Beijing Univ. of Posts & Telecom',
+	degree: 'B.S.',
+	from: '2014',
+	to: '2018',
+};
+
 export const links: Link[] = [
+	{label: 'ListenHub', href: 'https://listenhub.ai', display: 'listenhub.ai'},
 	{label: 'GitHub', href: 'https://github.com/0xFANGO', display: 'github.com/0xFANGO'},
-	{label: 'Website', href: 'https://fango.dev', display: 'fango.dev'},
+	{label: 'Website', href: 'https://fango.blog', display: 'fango.blog'},
 ];

@@ -1,10 +1,11 @@
-import {Box, useApp, useInput} from 'ink';
+import {Box, Text, useApp, useInput} from 'ink';
 import type {FC} from 'react';
-import {profile, experiences, projects, links} from './data.js';
+import {profile, experiences, projects, education, links} from './data.js';
 import {Header} from './components/header.js';
 import {Experience} from './components/experience.js';
 import {Projects} from './components/projects.js';
 import {Links} from './components/links.js';
+import {Eevee} from './components/waveform.js';
 
 export const App: FC = () => {
 	const {exit} = useApp();
@@ -23,13 +24,18 @@ export const App: FC = () => {
 			paddingY={1}
 			width={54}
 		>
-			<Header
-				name={profile.name}
-				title={profile.title}
-				tagline={profile.tagline}
-			/>
+			<Text bold color="white">{'🎙️ '}{profile.name}</Text>
+			<Text color="cyan">{profile.title}</Text>
+				<Text dimColor>{profile.tagline}</Text>
 			<Experience experiences={experiences} />
 			<Projects projects={projects} />
+			<Box flexDirection="column" paddingTop={1}>
+				<Text bold color="red">Education</Text>
+				<Box justifyContent="space-between">
+					<Text>{education.school}</Text>
+					<Text dimColor>{education.degree} {education.from}–{education.to}</Text>
+				</Box>
+			</Box>
 			<Links links={links} />
 		</Box>
 	);
