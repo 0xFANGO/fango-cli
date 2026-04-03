@@ -9,6 +9,7 @@ export interface Experience {
 export interface Project {
 	name: string;
 	description: string;
+	href: string;
 }
 
 export interface Link {
@@ -56,10 +57,10 @@ export const experiences: Experience[] = [
 ];
 
 export const projects: Project[] = [
-	{name: 'ListenHub', description: 'AI audio platform — podcasts, TTS, video'},
-	{name: 'LH Skills', description: 'AI content skills for Claude Code'},
-	{name: 'LH SDK', description: 'TypeScript SDK for ListenHub API'},
-	{name: 'fango-cli', description: 'This terminal card you\'re looking at'},
+	{name: 'ListenHub', description: 'AI audio platform', href: 'https://listenhub.ai'},
+	{name: 'LH Skills', description: 'AI skills for Claude Code', href: 'https://github.com/marswaveai/skills'},
+	{name: 'LH SDK', description: 'TypeScript SDK', href: 'https://github.com/marswaveai/listenhub-sdk'},
+	{name: 'fango-cli', description: 'This terminal card', href: 'https://github.com/0xFANGO/fango-cli'},
 ];
 
 export const education = {

@@ -1,4 +1,5 @@
 import {Box, Text} from 'ink';
+import Link from 'ink-link';
 import type {FC} from 'react';
 import type {Project} from '../data.js';
 
@@ -24,7 +25,9 @@ export const Projects: FC<ProjectsProps> = ({projects}) => (
 		</Box>
 		{projects.map((proj) => (
 			<Box key={proj.name} gap={1}>
-				<Text bold color="white">{proj.name}</Text>
+				<Link url={proj.href}>
+					<Text bold color="white">{proj.name}</Text>
+				</Link>
 				<Text dimColor>·</Text>
 				<Text dimColor>{truncate(proj.description, 30)}</Text>
 			</Box>
