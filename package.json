@@ -15,6 +15,7 @@
   "scripts": {
     "build": "tsup",
     "dev": "tsx source/cli.tsx",
+    "test": "echo 'no tests'",
     "prepublishOnly": "pnpm build"
   },
   "keywords": [
