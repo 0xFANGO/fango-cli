@@ -1,11 +1,11 @@
-# fango
+# fangge
 
 My terminal business card.
 
 ## Usage
 
 ```
-npx fango
+npx fangge
 ```
 
 ## Development

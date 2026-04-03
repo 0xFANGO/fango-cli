@@ -1,10 +1,10 @@
 {
-  "name": "fango",
+  "name": "fangge",
   "version": "1.0.1",
   "description": "Fango's terminal business card — run npx fango",
   "type": "module",
   "bin": {
-    "fango": "./dist/cli.js"
+    "fangge": "./dist/cli.js"
   },
   "files": [
     "dist"
