@@ -24,7 +24,11 @@ export const App: FC = () => {
 			paddingY={1}
 			width={54}
 		>
-			<Text bold color="white">{'🎙️ '}{profile.name}</Text>
+			<Text>
+				<Text bold color="white">{'🎙️ '}{profile.fullName.first} </Text>
+				<Text bold color="red">{profile.fullName.last}</Text>
+				<Text dimColor>{' ('}{profile.name}{')'}</Text>
+			</Text>
 			<Text color="cyan">{profile.title}</Text>
 				<Text dimColor>{profile.tagline}</Text>
 			<Experience experiences={experiences} />

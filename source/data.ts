@@ -19,6 +19,7 @@ export interface Link {
 
 export const profile = {
 	name: 'Fango',
+	fullName: {first: 'Fangge', last: 'Zhao'},
 	title: 'Solo Builder & AI Engineer',
 	tagline: 'Building ListenHub — turn anything into podcasts, speech & video.',
 };
