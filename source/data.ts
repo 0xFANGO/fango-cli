@@ -56,6 +56,8 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
 	{name: 'ListenHub', description: 'AI audio platform — podcasts, TTS, video'},
+	{name: 'LH Skills', description: 'AI content skills for Claude Code'},
+	{name: 'LH SDK', description: 'TypeScript SDK for ListenHub API'},
 	{name: 'fango-cli', description: 'This terminal card you\'re looking at'},
 ];
 
