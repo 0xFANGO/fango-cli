@@ -25,7 +25,7 @@ export const App: FC = () => {
 			width={54}
 		>
 			<Text>
-				<Text bold color="white">{'🎙️ '}{profile.fullName.first} </Text>
+				<Text bold color="white">{'♪ '}{profile.fullName.first} </Text>
 				<Text bold color="red">{profile.fullName.last}</Text>
 				<Text dimColor>{' ('}{profile.name}{')'}</Text>
 			</Text>
