@@ -72,6 +72,9 @@ export const education = {
 
 export const links: Link[] = [
 	{label: 'ListenHub', href: 'https://listenhub.ai', display: 'listenhub.ai'},
+	{label: 'LH Skills', href: 'https://github.com/marswaveai/skills', display: 'github.com/marswaveai/skills'},
+	{label: 'LH SDK', href: 'https://github.com/marswaveai/listenhub-sdk', display: 'github.com/marswaveai/listenhub-sdk'},
 	{label: 'GitHub', href: 'https://github.com/0xFANGO', display: 'github.com/0xFANGO'},
+	{label: 'Email', href: 'mailto:silencerichard@163.com', display: 'silencerichard@163.com'},
 	{label: 'Website', href: 'https://fango.blog', display: 'fango.blog'},
 ];
