@@ -1,6 +1,6 @@
 {
   "name": "fangge",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Fango's terminal business card — run npx fango",
   "type": "module",
   "bin": {
