@@ -92,7 +92,7 @@ export const education = {
 };
 
 export const musicUrl =
-  "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3";
+  "https://archive.org/download/f7db6af68ab12dfa9894e8f6fff5e370954f6395457a5c5c00b45874a49138ec9a4b3f145fcc5e88/Super%20Mario%20Bros%20Owld.mp3";
 
 export const links: Link[] = [
   { label: "ListenHub", href: "https://listenhub.ai", display: "listenhub.ai" },

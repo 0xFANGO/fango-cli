@@ -59,7 +59,6 @@ export const App: FC = () => {
           <Text dimColor>{profile.tagline}</Text>
         </Box>
       </Box>
-      <MusicPlayer status={audio.status} />
       <Experience experiences={experiences} />
       <Projects projects={projects} />
       <Box flexDirection="column" paddingTop={1}>
@@ -74,6 +73,7 @@ export const App: FC = () => {
         </Box>
       </Box>
       <Links links={links} />
+      <MusicPlayer status={audio.status} />
     </Box>
   );
 };

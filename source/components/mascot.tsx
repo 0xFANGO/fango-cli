@@ -1,51 +1,55 @@
 import { Box, Text } from "ink";
 import type { FC } from "react";
 
-// Toad / Kinopio — half-block pixel art
-const R = "#E60012"; // Red (mushroom spots)
-const W = "#FFFFFF"; // White (mushroom cap)
-const S = "#FFDAB9"; // Skin (peach)
-const K = "#000000"; // Eyes (black pupils)
-const B = "#4169E1"; // Blue (vest)
-const Y = "#DAA520"; // Golden (shoes)
+// Mario — NES Super Mario Bros sprite (head, side-profile)
+const R = "#CE2029"; // Red (cap)
+const H = "#6B420C"; // Brown (hair & mustache)
+const S = "#E8A860"; // Skin
 
 export const Mascot: FC = () => (
-  <Box flexDirection="column" width={11}>
-    {/* Line 0: red mushroom dome */}
+  <Box flexDirection="column" width={12}>
+    {/* Line 0: cap (rows 0+1) */}
     <Text>
-      {"  "}
-      <Text color={R}>{"▄▄███▄▄"}</Text>
-      {"  "}
+      {" "}
+      <Text color={R}>{"▄█████▄▄▄"}</Text>{" "}
     </Text>
-    {/* Line 1: red cap with white spots */}
+    {/* Line 1: forehead + hair (rows 2+3) */}
     <Text>
-      <Text color={R}>{"▄█"}</Text>
-      <Text color={R} backgroundColor={R}>
+      <Text color={H}>{"▄"}</Text>
+      <Text color={H} backgroundColor={S}>
+        {"▀"}
+      </Text>
+      <Text color={H}>{"█"}</Text>
+      <Text color={H} backgroundColor={S}>
+        {"▀"}
+      </Text>
+      <Text color={S}>{"██"}</Text>
+      <Text color={H}>{"█"}</Text>
+      <Text color={S}>{"█▄▄"}</Text>{" "}
+    </Text>
+    {/* Line 2: face + mustache (rows 4+5) */}
+    <Text>
+      <Text color={H}>{"█"}</Text>
+      <Text color={S} backgroundColor={H}>
+        {"▀"}
+      </Text>
+      <Text color={H} backgroundColor={S}>
         {"▀▀"}
       </Text>
-      <Text color={R}>{"███"}</Text>
-      <Text color={R} backgroundColor={R}>
+      <Text color={S}>{"██"}</Text>
+      <Text color={S} backgroundColor={H}>
+        {"▀"}
+      </Text>
+      <Text color={H}>{"█"}</Text>
+      <Text color={S} backgroundColor={H}>
         {"▀▀"}
       </Text>
-      <Text color={R}>{"█▄"}</Text>
+      <Text color={S}>{"▀"}</Text>
     </Text>
-    {/* Line 2: face with eyes */}
+    {/* Line 3: chin (row 6) */}
     <Text>
       {"  "}
-      <Text color={S}>{"█"}</Text>
-      <Text color={W} backgroundColor={K}>
-        {"•"}
-      </Text>
-      <Text color={S}>{"███"}</Text>
-      <Text color={W} backgroundColor={K}>
-        {"•"}
-      </Text>
-      <Text color={S}>{"█"}</Text>
-      {"  "}
-    </Text>
-    <Text>
-      {"  "}
-      <Text color={S}>{"███████"}</Text>
+      <Text color={S}>{"▀▀▀▀▀▀▀"}</Text>
       {"  "}
     </Text>
   </Box>

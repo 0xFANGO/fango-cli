@@ -30,45 +30,38 @@ export function useAudioPlayer(url: string) {
 					return;
 				}
 
-				const getter = url.startsWith('https') ? httpsGet : httpGet;
 				const file = createWriteStream(dest);
 
-				const request = getter(url, (res) => {
-					// Follow redirects
-					if (
-						res.statusCode &&
-						res.statusCode >= 300 &&
-						res.statusCode < 400 &&
-						res.headers.location
-					) {
-						file.close();
-						const redirectGet = res.headers.location.startsWith('https')
-							? httpsGet
-							: httpGet;
-						redirectGet(res.headers.location, (redirectRes) => {
-							redirectRes.pipe(file);
-							file.on('finish', () => {
-								file.close();
-								resolve(dest);
-							});
-						}).on('error', reject);
-						return;
-					}
+				const follow = (target: string, maxRedirects = 5) => {
+					const getter = target.startsWith('https') ? httpsGet : httpGet;
+					getter(target, (res) => {
+						if (
+							res.statusCode &&
+							res.statusCode >= 300 &&
+							res.statusCode < 400 &&
+							res.headers.location &&
+							maxRedirects > 0
+						) {
+							res.resume();
+							follow(res.headers.location, maxRedirects - 1);
+							return;
+						}
 
-					res.pipe(file);
-					file.on('finish', () => {
+						res.pipe(file);
+						file.on('finish', () => {
+							file.close();
+							resolve(dest);
+						});
+					}).on('error', (err) => {
 						file.close();
-						resolve(dest);
+						try {
+							unlinkSync(dest);
+						} catch {}
+						reject(err);
 					});
-				});
+				};
 
-				request.on('error', (err) => {
-					file.close();
-					try {
-						unlinkSync(dest);
-					} catch {}
-					reject(err);
-				});
+				follow(url);
 			}),
 		[url],
 	);
